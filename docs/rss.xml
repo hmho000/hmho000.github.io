@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Kj的Blog</title><link>https://hmho000.github.io</link><description>发现世界上所有美好的事物，分享有趣的东西</description><copyright>Kj的Blog</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://github.githubassets.com/favicons/favicon.svg</url><title>avatar</title><link>https://hmho000.github.io</link></image><lastBuildDate>Tue, 28 Apr 2026 17:26:44 +0000</lastBuildDate><managingEditor>Kj的Blog</managingEditor><ttl>60</ttl><webMaster>Kj的Blog</webMaster><item><title>sunshine+moonlight内网串流方案（kj整理）</title><link>https://hmho000.github.io/post/sunshine%2Bmoonlight-nei-wang-chuan-liu-fang-an-%EF%BC%88kj-zheng-li-%EF%BC%89.html</link><description># Windows 部署 Moonlight + Sunshine 内网串流完整教程
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Kj的Blog</title><link>https://hmho000.github.io</link><description>发现世界上所有美好的事物，分享有趣的东西</description><copyright>Kj的Blog</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://github.githubassets.com/favicons/favicon.svg</url><title>avatar</title><link>https://hmho000.github.io</link></image><lastBuildDate>Thu, 24 Dec 2026 16:49:26 +0000</lastBuildDate><managingEditor>Kj的Blog</managingEditor><ttl>60</ttl><webMaster>Kj的Blog</webMaster><item><title>sunshine+moonlight内网串流方案（kj整理）</title><link>https://hmho000.github.io/post/sunshine%2Bmoonlight-nei-wang-chuan-liu-fang-an-%EF%BC%88kj-zheng-li-%EF%BC%89.html</link><description># Windows 部署 Moonlight + Sunshine 内网串流完整教程
 
 Moonlight 配合 Sunshine 是目前体验最佳、延迟最低的开源局域网/公网串流方案，完美替代了已经被 NVIDIA 弃用的 GameStream 功能。</description><guid isPermaLink="true">https://hmho000.github.io/post/sunshine%2Bmoonlight-nei-wang-chuan-liu-fang-an-%EF%BC%88kj-zheng-li-%EF%BC%89.html</guid><pubDate>Fri, 20 Mar 2026 09:17:59 +0000</pubDate></item><item><title>挑战杯环境配置</title><link>https://hmho000.github.io/post/tiao-zhan-bei-huan-jing-pei-zhi.html</link><description># 环境配置指南
 
@@ -26,17 +26,17 @@ IntelliJ IDEA 是用来编写 Java 程序的主要工具之一，但它本身不
 
 ​	Visual Studio是我们用来编写C++程序的主要工具，我们先将它打开
 
-![1541383178746](http://1s1.cc:8080/wp-content/uploads/2025/05/1541383178746.png)
+![1541383178746](https://hmho000.github.io/images/cpp-basics/1541383178746.png)
 
 
 
-![1541384366413](http://1s1.cc:8080/wp-content/uploads/2025/05/1541384366413.png)
+![1541384366413](https://hmho000.github.io/images/cpp-basics/1541384366413.png)
 
 #### 1.1.2 创建文件
 
 右键源文件，选择添加-&gt;新建项
 
-![1541383817248](http://1s1.cc:8080/wp-content/uploads/2025/05/1541383817248.png)
+![1541383817248](https://hmho000.github.io/images/cpp-basics/1541383817248.png)
 
 给C++文件起个名称，然后点击添加即可。</description><guid isPermaLink="true">https://hmho000.github.io/post/C%2B%2B-ji-chu-ru-men-%28by--hei-ma-cheng-xu-yuan-%EF%BC%89.html</guid><pubDate>Mon, 19 May 2025 10:17:13 +0000</pubDate></item><item><title>校园网的破解与53端口</title><link>https://hmho000.github.io/post/xiao-yuan-wang-de-po-jie-yu-53-duan-kou.html</link><description># 起因  &#13;
 &#13;
